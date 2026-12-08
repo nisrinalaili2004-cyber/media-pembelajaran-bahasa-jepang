@@ -26,8 +26,8 @@
 <body>
 
     <!-- Ganti URL di bawah dengan URL web app Google Apps Script Anda -->
-    <iframe src="https://script.google.com/macros/s/AKfycbyUgmaRXlShRRWJVHBknHiWfbtqdP8iEDk2In9JzlZuDdOTLocnjXmkPDTnIAB0w267/exec" 
-            title="Sistem Iuran Qurban">
+    <iframe src="https://script.google.com/macros/s/AKfycbzdlkBj-_dDyQevfL56HVipKEes_4iLaao6ZOzsfZIkyui3aYjuHZgBdpSwByQS_89lwA/exec" 
+            title="media pembelajaran bahasa jepang">
     </iframe>
 
 </body>
